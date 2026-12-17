@@ -18,4 +18,4 @@ requirements:
 
 tests:
 	# looks like we can't test chapters with interactives
-	cd code; pytest --nbmake chap0[2346789].ipynb
+	cd code; pytest --nbmake chap0[2346789]/chap0[2346789].ipynb

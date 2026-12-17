@@ -33,7 +33,7 @@ def plot_filter():
 def read_response():
     """Reads the impulse response file and removes the initial silence.
     """
-    response = thinkdsp.read_wave('180960__kleeb__gunshot.wav')
+    response = thinkdsp.read_wave('sounds/180960__kleeb__gunshot.wav')
     start = 0.26
     response = response.segment(start=start)
     response.shift(-start)
@@ -58,7 +58,7 @@ def plot_response(response):
                      ylabel='Amplitude')
     thinkplot.save(root='systems6')
 
-    violin = thinkdsp.read_wave('92002__jcveliz__violin-origional.wav')
+    violin = thinkdsp.read_wave('sounds/92002__jcveliz__violin-origional.wav')
 
     start = 0.11
     violin = violin.segment(start=start)

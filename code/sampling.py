@@ -18,7 +18,7 @@ FORMATS = ['pdf', 'eps']
 
 
 def plot_beeps():
-    wave = thinkdsp.read_wave('253887__themusicalnomad__positive-beeps.wav')
+    wave = thinkdsp.read_wave('sounds/253887__themusicalnomad__positive-beeps.wav')
     wave.normalize()
 
     thinkplot.preplot(3)
@@ -55,7 +55,7 @@ def plot_beeps():
 XLIM = [-22050, 22050]
 
 def plot_am():
-    wave = thinkdsp.read_wave('105977__wcfl10__favorite-station.wav')
+    wave = thinkdsp.read_wave('sounds/105977__wcfl10__favorite-station.wav')
     wave.unbias()
     wave.normalize()
 
@@ -337,7 +337,7 @@ def plot_impulses(wave):
 
 
 def main():
-    wave = thinkdsp.read_wave('328878__tzurkan__guitar-phrase-tzu.wav')
+    wave = thinkdsp.read_wave('sounds/328878__tzurkan__guitar-phrase-tzu.wav')
     wave.normalize()
 
     plot_sampling3(wave, 'sampling5')
@@ -346,7 +346,7 @@ def main():
     plot_beeps()
     plot_am()
 
-    wave = thinkdsp.read_wave('263868__kevcio__amen-break-a-160-bpm.wav')
+    wave = thinkdsp.read_wave('sounds/263868__kevcio__amen-break-a-160-bpm.wav')
     wave.normalize()
     plot_impulses(wave)
 

@@ -85,38 +85,38 @@ $(DOCPY):
 
 
 NOTEBOOKS = \
-cacophony.ipynb \
-chap01.ipynb \
-chap01preview.ipynb \
-chap01soln.ipynb \
-chap02.ipynb \
-chap02soln.ipynb \
-chap03.ipynb \
-chap03soln.ipynb \
-chap04.ipynb \
-chap04soln.ipynb \
-chap05.ipynb \
-chap05soln.ipynb \
-chap06.ipynb \
-chap06soln.ipynb \
-chap07.ipynb \
-chap07soln.ipynb \
-chap08.ipynb \
-chap08soln.ipynb \
-chap09.ipynb \
-chap09soln.ipynb \
-chap10.ipynb \
-chap10preview.ipynb \
-chap10soln.ipynb \
-chap11.ipynb \
-chap11soln.ipynb \
+extras/cacophony.ipynb \
+chap01/chap01.ipynb \
+chap01/chap01preview.ipynb \
+chap01/chap01soln.ipynb \
+chap02/chap02.ipynb \
+chap02/chap02soln.ipynb \
+chap03/chap03.ipynb \
+chap03/chap03soln.ipynb \
+chap04/chap04.ipynb \
+chap04/chap04soln.ipynb \
+chap05/chap05.ipynb \
+chap05/chap05soln.ipynb \
+chap06/chap06.ipynb \
+chap06/chap06soln.ipynb \
+chap07/chap07.ipynb \
+chap07/chap07soln.ipynb \
+chap08/chap08.ipynb \
+chap08/chap08soln.ipynb \
+chap09/chap09.ipynb \
+chap09/chap09soln.ipynb \
+chap10/chap10.ipynb \
+chap10/chap10preview.ipynb \
+chap10/chap10soln.ipynb \
+chap11/chap11.ipynb \
+chap11/chap11soln.ipynb \
 cumsum_example.ipynb \
-dft_example.ipynb \
+extras/dft_example.ipynb \
 diff_int.ipynb \
-phase.ipynb \
-saxophone.ipynb \
-scipy2015_demo.ipynb \
-voss.ipynb \
+extras/phase.ipynb \
+extras/saxophone.ipynb \
+extras/scipy2015_demo.ipynb \
+extras/voss.ipynb \
 
 SCRIPTS = $(NOTEBOOKS:ipynb=py)
 
@@ -142,5 +142,5 @@ run_scripts:
 	# can run without interaction
 	for script in $(SCRIPTS) ; do \
 	    echo $$script ; \
-		ipython $$script ; \
+		(cd $$(dirname $$script) && ipython $$(basename $$script)) ; \
 	done

@@ -24,7 +24,7 @@ def plot_tuning(start=7.0, duration=0.006835):
     print(period, freq)
     assert abs(freq - 438.917337235) < 1e-7
 
-    wave = thinkdsp.read_wave('18871__zippi1__sound-bell-440hz.wav')
+    wave = thinkdsp.read_wave('sounds/18871__zippi1__sound-bell-440hz.wav')
 
     segment = wave.segment(start, duration)
     segment.normalize()
@@ -48,7 +48,7 @@ def plot_violin(start=1.30245, duration=0.00683):
     print(period, freq)
     assert abs(freq - 439.238653001) < 1e-7
 
-    wave = thinkdsp.read_wave('92002__jcveliz__violin-origional.wav')
+    wave = thinkdsp.read_wave('sounds/92002__jcveliz__violin-origional.wav')
 
     segment = wave.segment(start, duration)
     segment.normalize()
@@ -68,7 +68,7 @@ def segment_violin(start=1.2, duration=0.6):
     start: start time of the segment in seconds
     duration: in seconds
     """
-    wave = thinkdsp.read_wave('92002__jcveliz__violin-origional.wav')
+    wave = thinkdsp.read_wave('sounds/92002__jcveliz__violin-origional.wav')
 
     # extract a segment
     segment = wave.segment(start, duration)

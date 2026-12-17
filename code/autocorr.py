@@ -172,7 +172,7 @@ def plot_autocorr():
 def plot_singing_chirp():
     """Makes a spectrogram of the vocal chirp recording.
     """
-    wave = thinkdsp.read_wave('28042__bcjordan__voicedownbew.wav')
+    wave = thinkdsp.read_wave('sounds/28042__bcjordan__voicedownbew.wav')
     wave.normalize()
 
     duration = 0.01
@@ -211,7 +211,7 @@ def plot_singing_chirp():
 def plot_correlate():
     """Plots the autocorrelation function computed by np.
     """
-    wave = thinkdsp.read_wave('28042__bcjordan__voicedownbew.wav')
+    wave = thinkdsp.read_wave('sounds/28042__bcjordan__voicedownbew.wav')
     wave.normalize()
     segment = wave.segment(start=0.2, duration=0.01)
 
